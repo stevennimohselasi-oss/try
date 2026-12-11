@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Youths Corner — Adult Lifestyle Store</title>
+  <meta name="description" content="Browse vapes, condoms, adult wellness products and protein supplements with responsible-use guidance.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">YOUTHS <span>CORNER</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Adult lifestyle & wellness</p>
+          <h1>Everything you need. One bold corner.</h1>
+          <p class="lead">Browse disposable vapes, pod systems, vape liquids, accessories, condoms, adult wellness products and protein shakes. This store is for adults of legal purchasing age only.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Shop the collection</a>
+            <a href="#featured" class="btn btn-ghost">See featured products</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="img/images (10).jpg" alt="Adult pod vaping device" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>Age restricted</strong><span>Adults of legal age only</span></div>
+        <div><strong>Clear guidance</strong><span>Nicotine information provided</span></div>
+        <div><strong>Quality devices</strong><span>Accessories and compatible parts</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured products</h2>
+          <a href="shop.html" class="link">Shop all products →</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About Youths Corner</h2>
+        <p>Youths Corner is a multi-category adult lifestyle store offering vaping devices, condoms, personal wellness products and protein supplements. We promote informed choices, responsible use and age-appropriate access to all applicable products.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="style-gallery-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="style-gallery-heading">Shop every category</h2>
+        </div>
+        <div class="inspiration-grid">
+          <a class="inspiration-card" href="shop.html?category=Disposable%20Vapes">
+            <img src="img/images (7).jpg" alt="Disposable vapes" loading="lazy">
+            <span>Disposable vapes</span>
+          </a>
+          <a class="inspiration-card" href="shop.html?category=Pod%20Systems">
+            <img src="img/images (10).jpg" alt="Pod systems" loading="lazy">
+            <span>Pod systems</span>
+          </a>
+          <a class="inspiration-card" href="shop.html?category=Vape%20Liquids">
+            <img src="img/images (9).jpg" alt="Vape liquids" loading="lazy">
+            <span>Vape liquids</span>
+          </a>
+          <a class="inspiration-card" href="shop.html?category=Pods%20%26%20Cartridges">
+            <img src="img/images (13).jpg" alt="Pod cartridges" loading="lazy">
+            <span>Pods and cartridges</span>
+          </a>
+          <a class="inspiration-card" href="shop.html?category=Accessories">
+            <img src="img/images (14).jpg" alt="Vaping accessories" loading="lazy">
+            <span>Accessories</span>
+          </a>
+          <a class="inspiration-card" href="shop.html?category=Pod%20Systems">
+            <img src="img/STLTH-OPEN-DEVICE-KIT-_CRC_-NAVY.avif" alt="Navy pod system kit" loading="lazy">
+            <span>Device kits</span>
+          </a>
+          <a class="inspiration-card" href="shop.html?category=Condoms">
+            <img src="img/images (19).jpg" alt="Condoms" loading="lazy">
+            <span>Condoms</span>
+          </a>
+          <a class="inspiration-card" href="shop.html?category=Dildos">
+            <img src="img/images (29).jpg" alt="Adult dildos" loading="lazy">
+            <span>Dildos</span>
+          </a>
+          <a class="inspiration-card" href="shop.html?category=Protein%20Shakes">
+            <img src="img/images (24).jpg" alt="Protein powders" loading="lazy">
+            <span>Protein Shakes</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Youths Corner. Adult categories require eligibility and age verification where applicable.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <script src="products.js"></script>
+  <script src="cart.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
